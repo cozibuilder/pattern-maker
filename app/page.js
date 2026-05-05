@@ -12,7 +12,7 @@ export default function SeamlessTileGenerator() {
   const [img, setImg] = useState(null);
   const [tiles, setTiles] = useState([]);
   const [blend, setBlend] = useState(25);
-  const [cols, setCols] = useState(10);
+  const [cols, setCols] = useState(40);
   const [threshold, setThreshold] = useState(128);
   const [bwMode, setBwMode] = useState(false);
   const [processing, setProcessing] = useState(false);
@@ -270,7 +270,7 @@ export default function SeamlessTileGenerator() {
 
             <div>
               <label style={S.label}>REPEAT — {cols}×{cols}</label>
-              <input type="range" min={2} max={20} value={cols}
+              <input type="range" min={2} max={40} value={cols}
                 onChange={(e) => setCols(Number(e.target.value))}
                 style={{ width: 140, accentColor: "#fff" }} />
             </div>
